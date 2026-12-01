@@ -351,7 +351,6 @@ class PanelAsistencia(QDialog):
                 elif tipo == "SALIDA":
                     self._salida = hora_str
 
-            # Ahora que se conocen los registros, ajustar botones
             self._actualizar_estado_botones(estado)
 
             self.tabla.setRowCount(0)
