@@ -56,9 +56,7 @@ class DialogoRegistro(QDialog):
             ANCHO_DIALOGO, max(self.layout().sizeHint().height(), 200)
         )
 
-    # ============================================================
-    # UI
-    # ============================================================
+    
     def _armar_ui(self):
         from app.ui.custom_title_bar import CustomTitleBar
 
